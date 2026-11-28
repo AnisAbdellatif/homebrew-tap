@@ -1,6 +1,6 @@
 cask "parabole" do
-  version "0.2.1"
-  sha256 "ddaf951216938a21900ee9d3502ee4624c8ff47e2c47ec46fb9d55c02bd662e4"
+  version "0.2.2"
+  sha256 "56472b201fe10d8243b26e51bb2fb8086060ba95675e79ec571b60d5971f08dc"
 
   url "https://github.com/AnisAbdellatif/parabole/releases/download/v#{version}/Parabole-#{version}-macos-arm64.dmg"
   name "Parabole"
