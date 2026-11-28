@@ -1,6 +1,6 @@
 cask "salatwidget" do
-  version "1.1.1"
-  sha256 "ff5dac62ff5fc8460a945aa3c6abd8e18f7889b15e19a0b9fb25c30dc4e86107"
+  version "1.1.2"
+  sha256 "f70d4ebd8ea82aff6f078c1e94c45d66ff084954743e0dad0ed1ced4981ac3d8"
 
   url "https://github.com/AnisAbdellatif/SalatWidget/releases/download/v#{version}/SalatWidget-#{version}.dmg"
   name "SalatWidget"
