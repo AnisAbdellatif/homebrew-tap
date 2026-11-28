@@ -12,11 +12,12 @@ cask "parabole" do
 
   app "Parabole.app"
 
-  # Ad-hoc signed, not notarized: drop the quarantine flag so Gatekeeper doesn't block launch.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Parabole.app"]
-  end
+  # Releases are Developer ID signed and notarized, so Gatekeeper accepts them. Uncomment only if a
+  # release ships ad-hoc signed (release CI without the signing secrets):
+  # postflight do
+  #   system_command "/usr/bin/xattr",
+  #                  args: ["-dr", "com.apple.quarantine", "#{appdir}/Parabole.app"]
+  # end
 
   zap trash: [
     "~/Library/Application Support/dev.parabole.Parabole",

@@ -11,10 +11,11 @@ cask "salatwidget" do
 
   app "SalatWidget.app"
 
-  # Ad-hoc signed, not notarized: drop the quarantine flag so Gatekeeper doesn't block launch.
-  postflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "SalatWidget.app"], base: :appdir
-  end
+  # Releases are Developer ID signed and notarized, so Gatekeeper accepts them. Uncomment only if a
+  # release ships ad-hoc signed (release CI without the signing secrets):
+  # postflight_steps do
+  #   run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "SalatWidget.app"], base: :appdir
+  # end
 
   zap trash: [
     "~/Library/Application Support/SalatWidget",
