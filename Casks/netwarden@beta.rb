@@ -1,6 +1,6 @@
 cask "netwarden@beta" do
-  version "0.1.1-beta.12"
-  sha256 "ed3b424e32c65c7e555fbe2e8107f4dad617a2bee0ccb1dfb4dfca92e1ad8ef7"
+  version "0.1.1-beta.13"
+  sha256 "d96a687ecc4fed603759012fbcb79076a7a66600d97057a3a8ee428c7e77ca85"
 
   url "https://github.com/AnisAbdellatif/netwarden/releases/download/v#{version}/NetWarden-#{version}-macos.zip"
   name "NetWarden"
@@ -8,7 +8,7 @@ cask "netwarden@beta" do
   homepage "https://github.com/AnisAbdellatif/netwarden"
 
   conflicts_with cask: "netwarden"
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "NetWarden.app"
 
