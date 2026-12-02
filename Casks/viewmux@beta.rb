@@ -1,6 +1,6 @@
 cask "viewmux@beta" do
-  version "0.1.0-beta.1"
-  sha256 "92c7cd1994ae88823c6c7784f7b1817b47320b52bf300c7cf78880b72180ea1b"
+  version "0.1.0-beta.2"
+  sha256 "82339b9656dcd79679cca4a6521cd24eadfad5188da64b176a46e567533bc2ba"
 
   url "https://github.com/AnisAbdellatif/Viewmux/releases/download/v#{version}/viewmux-#{version}-macos-universal.dmg"
   name "Viewmux (Beta)"
