@@ -1,6 +1,6 @@
 cask "cometdesk" do
-  version "0.1.2"
-  sha256 "1c57757f8fd5608b03ef843440641648b42f53c9b4070c97bae812324eb5f960"
+  version "0.1.3"
+  sha256 "6948f5617f7481f10c3fc12673ce115b5f61ce44528b4544b5edd7e7f542e2ec"
 
   url "https://github.com/AnisAbdellatif/cometdesk/releases/download/v#{version}/CometDesk-#{version}-arm64.dmg"
   name "CometDesk"
