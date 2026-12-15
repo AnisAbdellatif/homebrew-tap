@@ -1,6 +1,6 @@
 cask "netwarden@beta" do
-  version "0.1.1-beta.14"
-  sha256 "519419e3f43f054d4c8fb1c2cfacdc4d126ef998404bd0d2bf10bb435ea50c5d"
+  version "0.1.1-beta.15"
+  sha256 "d4d9bc33cbe3089425c437a76d58bef83040911ca569a6ae00e0f88598049507"
 
   url "https://github.com/AnisAbdellatif/netwarden/releases/download/v#{version}/NetWarden-#{version}-macos.zip"
   name "NetWarden"
